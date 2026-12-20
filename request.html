@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Request a Service | Extra Hands</title><meta name="description" content="Send a booking request.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body><header class="site-header" id="hdr"></header>
+<main>
+
+<section class="page-title"><div class="wrap"><h1>Request a service</h1><p>Tell me what you need and when. This is a request only. I’ll reply to confirm before anything is booked.</p></div></section>
+<section style="padding-top:1rem"><div class="wrap">
+<form id="req" novalidate>
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+<label>Service<select name="service" required></select></label>
+<div class="row"><label>Preferred date<input type="date" name="date" required></label>
+<label>Preferred time<select name="time"></select></label></div>
+<p id="hint" class="note"></p>
+<label>Your name<input name="name" required autocomplete="name"></label>
+<div class="row"><label>Email<input type="email" name="email" required autocomplete="email"></label>
+<label>Phone<input type="tel" name="phone" required autocomplete="tel"></label></div>
+<label>Details<textarea name="details" rows="4" placeholder="Address or area, number of kids or pets, anything helpful"></textarea></label>
+<button class="btn" type="submit">Send request</button>
+<p id="msg" role="status" aria-live="polite"></p>
+<p class="note">Sending a request does not book anything. <a href="availability.html">Check the calendar</a> first.</p>
+</form></div></section>
+</main>
+<footer id="ftr"></footer>
+<script src="config.js"></script><script src="script.js"></script></body></html>
